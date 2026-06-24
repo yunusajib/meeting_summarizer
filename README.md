@@ -96,7 +96,7 @@ The speaker diarization model requires a free Hugging Face account and token.
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/ictBioRtc/meeting_summarizer.git
+git clone https://github.com/yunusajib/meeting_summarizer.git
 cd meeting_summarizer
 
 # 2. Create and activate a virtual environment (recommended)
